@@ -24,40 +24,22 @@ Building beautiful interfaces, useful applications, and digital experiences.
 
 </div>
 
-<!-- ==================== ABOUT ME ==================== -->
-
 👨‍💻 About Me
-javascript
-const abhishek = {
-    name: "Abhishek Dutta",
-    location: "India 🇮🇳",
-    role: "Frontend Developer",
-    currentlyWorkingOn: "URL Shortener",
-    currentlyLearning: "MERN Stack",
-    collaboration: "Music Academy",
-    lookingForHelp: "Hotel Website",
-    interests: [
-        "Web Development",
-        "Frontend Engineering",
-        "UI/UX",
-        "Open Source"
-    ],
-    technologies: {
-        frontend: ["React", "Next.js", "Tailwind CSS", "TypeScript"],
-        backend: ["Node.js", "Express.js"],
-        databases: ["MongoDB", "MySQL", "PostgreSQL"],
-        tools: ["Git", "GitHub", "Postman"]
-    },
-    motto: "Code. Learn. Build. Repeat. 🚀"
-};
 
-🔭 Currently building URL Shortener.
-🌱 Learning and exploring the MERN Stack.
-👯 Interested in collaborating on Music Academy.
-🤝 Looking for collaboration and guidance on a Hotel Website.
-💬 Ask me about React.js, Next.js, Express.js, Node.js, TypeScript, Tailwind CSS, SQL and MySQL.
-📫 Reach me at **abhishekfreelance47@gmail.com**.
+<img align="right" alt="Developer Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
+Hi, I'm Abhishek Dutta, a Frontend Developer from India 🇮🇳 with a passion for crafting modern, responsive, and intuitive web experiences.
+
+I enjoy transforming ideas into functional applications, writing clean and maintainable code, and exploring technologies that make the web better. I'm continuously expanding my skills across frontend and backend development to grow as a well-rounded full-stack developer.
+
+💻 Focus: Frontend Development & Modern Web Technologies
+🔭 Currently Building: URL Shortener
+🌱 Currently Exploring: MERN Stack & Full-Stack Development
+🤝 Open to: Collaborations, Open-Source Projects & New Opportunities
+💬 Tech Discussions: React.js, Next.js, JavaScript, TypeScript, Node.js, Express.js & Tailwind CSS
+📩 Contact: abhishekfreelance47@gmail.com
+
+<br clear="right"/>
 <!-- ==================== TECH STACK ==================== -->
 
 🛠️ Languages & Technologies
